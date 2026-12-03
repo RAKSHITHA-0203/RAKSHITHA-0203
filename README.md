@@ -2,7 +2,7 @@
 
 # Rakshitha A J
 
-### Data Analytics · AI/ML · Business Intelligence
+### Data Analytics · AI/ML 
 
 I like exploring data, building recommendation-focused projects, and making insights easier to understand and use.
 
@@ -138,7 +138,7 @@ Explored a sample sales dataset with Python, Pandas, and Matplotlib.
 
 ---
 
-## ## 📜 Certifications & Professional Learning
+## 📜 Certifications & Professional Learning
 
 - **NPTEL** — Machine Learning and Deep Learning: Fundamentals and Applications
 - **HackerRank** — SQL (Basic)
