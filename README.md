@@ -9,9 +9,7 @@ I like exploring data, building recommendation-focused projects, and making insi
 <p>
   <img alt="Data Analytics" src="https://img.shields.io/badge/Data%20Analytics-2563EB?style=flat-square" />
   <img alt="Artificial Intelligence and Machine Learning" src="https://img.shields.io/badge/AI%20%26%20Machine%20Learning-7C3AED?style=flat-square" />
-  <img alt="Business Intelligence" src="https://img.shields.io/badge/Business%20Intelligence-0891B2?style=flat-square" />
-</p>
-
+ 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RAKSHITHA-0203)
 
 </div>
