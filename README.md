@@ -52,6 +52,10 @@ Explored a sample sales dataset with Python, Pandas, and Matplotlib.
 - Compared product and category revenue and summarized units sold.
 - Checked the data and visualized findings to make the comparisons easy to follow.
 
+### 🍽️ [Zomato Bengaluru Restaurant Rating Analysis](./zomato_rating_analysis/)
+
+A modular EDA project examining Bengaluru restaurant ratings, location performance, cuisine preferences, pricing patterns, and customer engagement using Python, Pandas, NumPy, Matplotlib, and Seaborn. It runs on a locally supplied authorized dataset; no findings are claimed until the data is provided.
+
 ### 🧭 [OFFBEAT — Travel Discovery & Recommendations](https://github.com/RAKSHITHA-0203/OFFBEAT)
 
 - A travel discovery platform that helps people explore lesser-known destinations.
