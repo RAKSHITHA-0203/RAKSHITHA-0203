@@ -1,6 +1,6 @@
 <div align="center">
 
-# Rakshitha 👋
+# Rakshitha A J
 
 ### Data Analytics · AI/ML · Business Intelligence
 
