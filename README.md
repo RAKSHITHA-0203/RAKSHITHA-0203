@@ -138,9 +138,17 @@ Explored a sample sales dataset with Python, Pandas, and Matplotlib.
 
 ---
 
-## Certifications
+## ## 📜 Certifications & Professional Learning
 
-No certifications are listed here; this portfolio focuses on verified projects and skills.
+- **NPTEL** — Machine Learning and Deep Learning: Fundamentals and Applications
+- **HackerRank** — SQL (Basic)
+- **HackerRank** — SQL (Intermediate)
+- **Kaggle** — Data Visualization
+- **Simplilearn** — SQL for Data Analysis
+- **FutureSkills Prime / NASSCOM** — Exploratory Data Analysis
+- **Udemy** — Real Life Machine Learning and Data Science Project
+- **Forage – Commonwealth Bank** — Introduction to Data Science Job Simulation
+- **Forage** — Product Management Job Simulation.
 
 ---
 
