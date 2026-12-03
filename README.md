@@ -76,24 +76,6 @@ Explored a sample sales dataset with Python, Pandas, and Matplotlib.
 
 ## GitHub Statistics
 
-<p align="center">
-  <img width="100%" alt="Live GitHub statistics for Rakshitha. If the card does not load, use the GitHub profile link below." src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=RAKSHITHA-0203&theme=tokyonight" />
-</p>
-<p align="center">
-  <img width="100%" alt="Live top languages in Rakshitha's public repositories. If the card does not load, use the GitHub profile link below." src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=RAKSHITHA-0203&theme=tokyonight" />
-</p>
-<p align="center">
-  <img width="100%" alt="Live contribution streak for Rakshitha. If the card does not load, use the GitHub profile link below." src="https://streak-stats.demolab.com?user=RAKSHITHA-0203&theme=tokyonight&hide_border=true" />
-</p>
-<p align="center">
-  <img width="100%" alt="Live GitHub contribution calendar for Rakshitha. If the graph does not load, use the GitHub profile link below." src="https://ghchart.rshah.org/RAKSHITHA-0203" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/RAKSHITHA-0203">See my GitHub profile for live activity and repositories</a>
-</p>
-
----
 
 ## My Journey
 
