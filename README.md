@@ -4,7 +4,7 @@
 
 ### Data Analytics · AI/ML 
 
-Passionate about uncovering patterns in data, exploring intelligent solutions, and transforming complex information into meaningful insights that drive better decisions.
+I enjoy turning data into stories, exploring how technology solves real-world problems, and building solutions that connect analytics with meaningful user experiences.
 
 <p>
   <img alt="Data Analytics" src="https://img.shields.io/badge/Data%20Analytics-2563EB?style=flat-square" />
