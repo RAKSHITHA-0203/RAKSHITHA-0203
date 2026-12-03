@@ -4,7 +4,7 @@
 
 ### Data Analytics · AI/ML 
 
-I like exploring data, building recommendation-focused projects, and making insights easier to understand and use.
+Passionate about uncovering patterns in data, exploring intelligent solutions, and transforming complex information into meaningful insights that drive better decisions.
 
 <p>
   <img alt="Data Analytics" src="https://img.shields.io/badge/Data%20Analytics-2563EB?style=flat-square" />
